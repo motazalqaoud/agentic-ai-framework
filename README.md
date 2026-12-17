@@ -194,14 +194,11 @@ wouldn't want an LLM invoking without human review.
 | `anthropic` (optional) | Real LLM backend via the Claude Messages API |
 | `pytest` | Test suite (21 tests, fully offline) |
 
-## About the author
+## Citation
 
-**Motaz Alqaoud, PhD**
-- PhD in Biomedical Engineering with focus on medical image analysis and deep learning
-- Senior AI/ML Engineer specializing in medical imaging, segmentation models, and clinical AI systems
-- GitHub: [@motazalqaoud](https://github.com/motazalqaoud)
-- LinkedIn: [linkedin.com/in/motazalqaoud](https://linkedin.com/in/motazalqaoud)
+If you use this software, please cite it; GitHub's "Cite this repository" button reads
+[`CITATION.cff`](CITATION.cff).
 
 ## License
 
-MIT -- see [LICENSE](LICENSE).
+MIT

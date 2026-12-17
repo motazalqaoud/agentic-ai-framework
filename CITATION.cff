@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "agentic-ai-framework"
+abstract: "A small, dependency-light framework for building tool-using LLM agents: ReAct loop, task planner, tool registry, and bounded memory, testable offline."
+type: software
+authors:
+  - family-names: Alqaoud
+    given-names: Motaz
+date-released: 2026-09-26
+license: MIT
+repository-code: "https://github.com/motazalqaoud/agentic-ai-framework"
