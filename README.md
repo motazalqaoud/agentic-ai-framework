@@ -1,7 +1,7 @@
 # agentic-ai-framework
 
 [![tests](https://github.com/motazalqaoud/agentic-ai-framework/actions/workflows/tests.yml/badge.svg)](https://github.com/motazalqaoud/agentic-ai-framework/actions/workflows/tests.yml)
-[![Python](https://img.shields.io/badge/Python-3.9%2B-blue)](https://python.org)
+[![Python](https://img.shields.io/badge/Python-3.10%2B-blue)](https://python.org)
 [![Tests](https://img.shields.io/badge/tests-26%20passing-brightgreen)](tests/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![GitHub](https://img.shields.io/badge/GitHub-motazalqaoud-black)](https://github.com/motazalqaoud)
@@ -85,7 +85,7 @@ agentic-ai-framework/
 │   └── research_agent.py    Planner + Executor chaining a multi-phase goal
 ├── tests/                   26 tests, all offline (MockLLMClient, no network, no API key)
 ├── docs/architecture.md     How the layers fit together, and why
-├── .github/workflows/       CI: tests on Python 3.9-3.12
+├── .github/workflows/       CI: tests on Python 3.10-3.13
 ├── CONTRIBUTING.md
 ├── requirements.txt
 └── pyproject.toml
@@ -168,7 +168,7 @@ pytest tests/ -v
 26 tests covering the agent loop (tool dispatch, unknown-tool handling, step-budget
 exhaustion, final-answer parsing, format-drift recovery), the tool registry and
 built-in tools, bounded and persisted memory, plan parsing, and multi-step
-execution -- all offline, and all run in CI against Python 3.9 through 3.12.
+execution -- all offline, and all run in CI against Python 3.10 through 3.13.
 
 Architecture and design rationale: [docs/architecture.md](docs/architecture.md).
 Contributing: [CONTRIBUTING.md](CONTRIBUTING.md).

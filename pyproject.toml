@@ -7,7 +7,7 @@ name = "agentic-ai-framework"
 version = "0.1.0"
 description = "A small, dependency-light framework for building tool-using LLM agents (ReAct loop, planner, memory, tool registry)."
 readme = "README.md"
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 license = { text = "MIT" }
 authors = [{ name = "Motaz Alqaoud" }]
 
